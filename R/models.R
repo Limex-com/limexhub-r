@@ -7,6 +7,7 @@
 #' @return A data frame containing the models data if the request is successful; NULL otherwise.
 #' @import jsonlite
 #' @import httr
+#' @importFrom data.table data.table
 #' @examples
 #' \dontrun{
 #'   models_data <- models(vendor = "boosted")

@@ -10,6 +10,7 @@
 #' @return A data frame containing the events data if the request is successful, NULL otherwise.
 #' @import jsonlite
 #' @import httr
+#' @importFrom data.table data.table
 #' @examples
 #' \dontrun{
 #'   events_data <- events(symbol = "AAPL", from = "2023-01-01", to = "2024-01-01")

@@ -9,6 +9,7 @@
 #' @return A data frame containing the news data if successful, NULL otherwise.
 #' @import jsonlite
 #' @import httr
+#' @importFrom data.table data.table
 #' @examples
 #' \dontrun{
 #'   news_data <- news(symbol = "BRX", from = "2023-11-27", to = "2023-11-28")

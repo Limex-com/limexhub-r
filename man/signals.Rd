@@ -2,7 +2,7 @@
 % Please edit documentation in R/signals.R
 \name{signals}
 \alias{signals}
-\title{Get Instruments Signals Data}
+\title{Get  Signals Data}
 \usage{
 signals(
   vendor = "boosted",

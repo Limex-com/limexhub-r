@@ -7,7 +7,7 @@
 #' @return A data frame containing instrument data, or NULL if the request fails.
 #' @import jsonlite
 #' @import httr
-#' @import data.table
+#' @importFrom data.table data.table
 #' @examples
 #' \dontrun{
 #'   instruments_data <- instruments(assets = 'stocks')
