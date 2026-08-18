@@ -11,6 +11,7 @@
 #' @return A data frame containing the signals data if the request is successful; NULL otherwise.
 #' @import jsonlite
 #' @import httr
+#' @importFrom data.table data.table
 #' @examples
 #' \dontrun{
 #'   signals_data <- signals(vendor = "boosted", symbol = "AAPL")

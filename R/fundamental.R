@@ -12,6 +12,7 @@
 #' @return A data frame containing the requested fundamental data if successful, NULL otherwise.
 #' @import jsonlite
 #' @import httr
+#' @importFrom data.table data.table
 #' @examples
 #' \dontrun{
 #'   fundamental_data <- fundamental(symbol = "AAPL")

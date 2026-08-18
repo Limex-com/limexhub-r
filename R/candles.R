@@ -10,6 +10,7 @@
 #' @return A data frame containing the candlestick data if the request was successful, NULL otherwise.
 #' @import jsonlite
 #' @import httr
+#' @importFrom data.table data.table
 #' @examples
 #' \dontrun{
 #'   candles_data <- candles(symbol = "BRX", from = "2023-07-31", to = "2023-08-24")
